@@ -1,0 +1,21 @@
+.prompt {
+  background: #EEF2F7;
+  border-left: 8px solid #2E4057;
+  padding: 14px 20px;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.reveal .footer {
+  font-size: 0.6em;
+  color: #2E4057;
+}
+
+.reveal table {
+  font-size: 0.8em;
+}
+
+.reveal .slide-logo {
+  max-height: 70px !important;
+}

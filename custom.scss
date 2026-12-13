@@ -1,0 +1,20 @@
+/*-- scss:defaults --*/
+$body-bg: #FBFAF7;
+$body-color: #2B2B2B;
+$link-color: #C8553D;
+$presentation-heading-color: #2E4057;
+$presentation-heading-font: "Georgia", serif;
+$presentation-font-size-root: 34px;
+$code-block-bg: #F4F1EA;
+
+/*-- scss:rules --*/
+.reveal h2 {
+  border-bottom: 3px solid $link-color;
+  padding-bottom: 8px;
+}
+
+.reveal section[data-background-color="#2E4057"] h2,
+.reveal section[data-background-color="#2E4057"] p,
+.reveal section[data-background-color="#2E4057"] li {
+  color: #FFFFFF;
+}
